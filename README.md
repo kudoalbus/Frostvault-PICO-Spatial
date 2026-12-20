@@ -67,4 +67,4 @@ adb shell am start -S -n studio.evergreen.frostvault/.LaunchActivity --ez rehear
 </details>
 
 - 冰蕨、雪花、雪道及城堡的绘制与模型生成代码见 [tools](tools) 和 [Kotlin 源码](app/src/main/java/studio/evergreen/frostvault)。风雪与冰裂声由 [foley.mjs](tools/foley.mjs) 合成。
-- [远山图](tools/alpine-ridge.md)、报名图标及海报主视觉采用 AI 辅助创作。海报为宣传美术，报名图标沿用应用内冰拱和雪花的造型。1.7.0 包内保留原来的矢量启动图标。
+- [远山图](tools/alpine-ridge.md)、报名图标及海报主视觉采用 AI 辅助创作。海报为宣传美术。普通和圆形[启动图标](app/src/main/res/drawable-nodpi/frostvault.png)与[报名图标](docs/Frostvault-Icon.png)使用同一张 1024 × 1024 像素的冰拱雪花 PNG。
