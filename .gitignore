@@ -1,0 +1,15 @@
+# Local development files
+.gradle/
+.kotlin/
+.idea/
+local.properties
+**/build/
+*.iml
+*.keystore
+*.jks
+*.apk
+*.aab
+*.log
+.DS_Store
+Thumbs.db
+.env*
